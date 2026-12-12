@@ -99,7 +99,21 @@
 
 <div align="center">
 
-  **Open to full-stack opportunities, freelance projects, and meaningful tech collaborations.**  
-  Feel free to connect via **[LinkedIn](https://www.linkedin.com/in/mohammad-amir-khasru-8b3400336/)** or drop a message at **[muhammadamirkhasru@gmail.com](mailto:muhammadamirkhasru@gmail.com)**.
+  <h3>📫 Let's Build Something Together</h3>
+
+  <p>
+    Open to <b>full-stack web development opportunities</b>, <b>freelance projects</b>, and <b>collaborative builds</b>.<br />
+    Let's connect and turn ideas into clean, reliable software.
+  </p>
+
+  <a href="https://www.linkedin.com/in/mohammad-amir-khasru-8b3400336/" target="_blank">
+    <img src="https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn" />
+  </a>
+  <a href="mailto:muhammadamirkhasru@gmail.com">
+    <img src="https://img.shields.io/badge/Send_an_Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Send an Email" />
+  </a>
+  <a href="https://khasruportfolio.netlify.app/" target="_blank">
+    <img src="https://img.shields.io/badge/Explore_Portfolio-0F172A?style=for-the-badge&logo=google-chrome&logoColor=2DD4BF" alt="Explore Portfolio" />
+  </a>
 
 </div>
