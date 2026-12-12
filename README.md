@@ -19,13 +19,7 @@
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   </a>
 
-  <br /><br />
-
-  <img src="https://komarev.com/ghpvc/?username=AmeerKhasru&color=2DD4BF&style=flat-square" alt="Profile Views" />
-
 </div>
-
-<br />
 
 ---
 
@@ -46,8 +40,6 @@
 
 </details>
 
-<br />
-
 ---
 
 ### ⚡ Tech Stack
@@ -59,15 +51,13 @@
     <img src="https://skillicons.dev/icons?i=c,cpp,py,js,ts,html,css&perline=7" alt="Languages" />
   </a>
 
-  <br /><br />
-
   <p><b>Frontend & Backend</b></p>
   <a href="https://skillicons.dev">
     <img src="https://skillicons.dev/icons?i=react,tailwind,nodejs,express,mongodb,postgres&perline=6" alt="Frontend and Backend" />
   </a>
-  <img src="https://cdn.simpleicons.org/jsonwebtokens/24292E?viewbox=auto" width="48" height="48" alt="JWT" />
-
-  <br /><br />
+  <a href="https://jwt.io" target="_blank">
+    <img src="https://cdn.simpleicons.org/jsonwebtokens/2DD4BF?viewbox=auto" width="44" height="44" alt="JWT" />
+  </a>
 
   <p><b>Tools & Deployment</b></p>
   <a href="https://skillicons.dev">
@@ -75,8 +65,6 @@
   </a>
 
 </div>
-
-<br />
 
 ---
 
@@ -91,9 +79,11 @@
   <img src="https://img.shields.io/github/followers/AmeerKhasru?label=Followers&style=for-the-badge&color=0F172A&labelColor=2DD4BF" alt="Followers" />
   <img src="https://img.shields.io/github/stars/AmeerKhasru?label=Stars&style=for-the-badge&color=0F172A&labelColor=F59E0B" alt="Stars" />
 
-</div>
+  <br /><br />
 
-<br />
+  <img src="https://komarev.com/ghpvc/?username=AmeerKhasru&color=2DD4BF&style=flat-square" alt="Profile Views" />
+
+</div>
 
 ---
 
