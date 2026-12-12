@@ -107,13 +107,13 @@
   </p>
 
   <a href="https://www.linkedin.com/in/mohammad-amir-khasru-8b3400336/" target="_blank">
-    <img src="https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn" />
+    <img src="https://img.shields.io/badge/Let's_Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Let's Connect on LinkedIn" />
   </a>
   <a href="mailto:muhammadamirkhasru@gmail.com">
-    <img src="https://img.shields.io/badge/Send_an_Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Send an Email" />
+    <img src="https://img.shields.io/badge/Hire_or_Collaborate_via_Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Hire or Collaborate via Email" />
   </a>
   <a href="https://khasruportfolio.netlify.app/" target="_blank">
-    <img src="https://img.shields.io/badge/Explore_Portfolio-0F172A?style=for-the-badge&logo=google-chrome&logoColor=2DD4BF" alt="Explore Portfolio" />
+    <img src="https://img.shields.io/badge/View_My_Projects_&_Work-0F172A?style=for-the-badge&logo=google-chrome&logoColor=2DD4BF" alt="View My Projects & Work" />
   </a>
 
 </div>
