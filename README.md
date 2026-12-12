@@ -101,10 +101,12 @@
 
   <h3>📫 Let's Build Something Together</h3>
 
-  <p>
-    Open to <b>full-stack web development opportunities</b>, <b>freelance projects</b>, and <b>collaborative builds</b>.<br />
-    Let's connect and turn ideas into clean, reliable software.
-  </p>
+  <blockquote>
+    <p align="center">
+      <b>Open to full-stack web development opportunities, freelance projects, and collaborative builds.</b><br />
+      Let's connect and turn ideas into clean, reliable software.
+    </p>
+  </blockquote>
 
   <a href="https://www.linkedin.com/in/mohammad-amir-khasru-8b3400336/" target="_blank">
     <img src="https://img.shields.io/badge/Let's_Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Let's Connect on LinkedIn" />
