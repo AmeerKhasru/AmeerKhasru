@@ -26,6 +26,7 @@
 ### 👨‍💻 Who Am I
 
 - 🚀 **Full-Stack Web Developer** focused on modern JavaScript/TypeScript ecosystems and clean user interfaces.
+- 🗄️ Working with **PostgreSQL** and **MongoDB** alongside **Node.js**, **Express.js**, and **React** to build structured, reliable applications.
 - 🎓 **B.Sc. in Computer Science & Engineering** from **BGC Trust University Bangladesh**.
 - 🔄 Transitioned into **Software Engineering** from a **Network Engineering** background.
 - 🤝 Active in community leadership as **Publicity & Publication Secretary (BCAA)** and **Financial Secretary (Rotaract Club Metrocity Chittagong)**.
@@ -35,7 +36,7 @@
 <br />
 
 - **Portfolio & Projects:** Check out my latest builds and live demos at **[khasruportfolio.netlify.app](https://khasruportfolio.netlify.app/)**.
-- **Engineering Mindset:** Combining structured problem-solving from CSE & networking with practical full-stack development.
+- **Engineering Mindset:** Combining structured problem-solving from CSE & networking with practical full-stack and database-driven development.
 - **Community & Leadership:** Coordinating alumni publications/initiatives at **BGCTUB CSE Alumni Association** and financial activities at **Rotaract Club Metrocity Chittagong**.
 
 </details>
@@ -51,9 +52,9 @@
     <img src="https://skillicons.dev/icons?i=c,cpp,py,js,ts,html,css&perline=7" alt="Languages" />
   </a>
 
-  <p><b>Frontend & Backend</b></p>
+  <p><b>Frontend, Backend & Databases</b></p>
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=react,tailwind,nodejs,express,mongodb,postgres&perline=6" alt="Frontend and Backend" />
+    <img src="https://skillicons.dev/icons?i=react,tailwind,nodejs,express,mongodb,postgres&perline=6" alt="Frontend, Backend and Databases" />
   </a>
   <a href="https://jwt.io" target="_blank">
     <img src="https://cdn.simpleicons.org/jsonwebtokens/2DD4BF?viewbox=auto" width="44" height="44" alt="JWT" />
@@ -107,5 +108,7 @@
   <a href="https://khasruportfolio.netlify.app/" target="_blank">
     <img src="https://img.shields.io/badge/View_My_Projects_&_Work-0F172A?style=for-the-badge&logo=google-chrome&logoColor=2DD4BF" alt="View My Projects & Work" />
   </a>
+
+  <p><sub>📧 <code>muhammadamirkhasru@gmail.com</code></sub></p>
 
 </div>
