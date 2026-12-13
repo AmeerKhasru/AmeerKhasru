@@ -109,6 +109,6 @@
     <img src="https://img.shields.io/badge/View_My_Projects_&_Work-0F172A?style=for-the-badge&logo=google-chrome&logoColor=2DD4BF" alt="View My Projects & Work" />
   </a>
 
-  <p><sub>📧 <code>muhammadamirkhasru@gmail.com</code></sub></p>
+  <p>📧 <b>Email:</b> <a href="mailto:muhammadamirkhasru@gmail.com">muhammadamirkhasru@gmail.com</a></p>
 
 </div>
