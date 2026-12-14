@@ -9,7 +9,7 @@
   <a href="https://khasruportfolio.netlify.app/" target="_blank">
     <img src="https://img.shields.io/badge/🌐_Portfolio-0F172A?style=for-the-badge&logoColor=2DD4BF" alt="Portfolio" />
   </a>
-  <a href="https://www.linkedin.com/in/mohammad-amir-khasru-8b3400336/" target="_blank">
+  <a href="https://www.linkedin.com/in/muhammadamirkhasru/" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
   <a href="mailto:muhammadamirkhasru@gmail.com">
@@ -99,7 +99,7 @@
     </p>
   </blockquote>
 
-  <a href="https://www.linkedin.com/in/mohammad-amir-khasru-8b3400336/" target="_blank">
+  <a href="https://www.linkedin.com/in/muhammadamirkhasru/" target="_blank">
     <img src="https://img.shields.io/badge/Let's_Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Let's Connect on LinkedIn" />
   </a>
   <a href="mailto:muhammadamirkhasru@gmail.com">
