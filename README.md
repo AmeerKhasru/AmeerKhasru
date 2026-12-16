@@ -28,7 +28,7 @@
 - 🚀 **Full-Stack Web Developer** focused on modern JavaScript/TypeScript ecosystems and clean user interfaces.
 - 🗄️ Working with **PostgreSQL** and **MongoDB** alongside **Node.js**, **Express.js**, and **React** to build structured, reliable applications.
 - 🎓 **B.Sc. in Computer Science & Engineering** from **BGC Trust University Bangladesh**.
-- 🤝 Active in community leadership as **Publicity & Publication Secretary (BCAA)** and **Financial Secretary (Rotaract Club Metrocity Chittagong)**.
+- 🤝 Active in community leadership as **Publicity & Publication Secretary (BGC Trust University Bangladesh CSE Alumni Associaton)** and **Financial Secretary (Rotaract Club Metrocity Chittagong)**.
 
 <details>
 <summary><b>✨ More About My Journey & Roles</b></summary>
