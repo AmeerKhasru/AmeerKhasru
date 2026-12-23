@@ -1,6 +1,6 @@
 <div align="center">
 
-  <h1>Muhammad Amir Khasru</h1>
+  <h1>Amir Khasru</h1>
 
   <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=21&pause=1000&color=2DD4BF&center=true&vCenter=true&width=540&lines=Full-Stack+Web+Developer+(MERN);TypeScript+%26+React+Developer;Building+Clean+%26+Scalable+Web+Apps" alt="Typing SVG" />
 
