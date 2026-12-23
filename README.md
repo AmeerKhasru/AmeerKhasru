@@ -1,7 +1,11 @@
 <div align="center">
 
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0F172A&customColorList=12&height=140&section=header&text=Muhammad%20Amir%20Khasru&fontSize=38&fontColor=2DD4BF&fontAlignY=38&desc=Full-Stack%20Web%20Developer%20%7C%20TypeScript%20%26%20PostgreSQL&descAlignY=62&descColor=E2E8F0" alt="Muhammad Amir Khasru" />
+
+  <img src="https://readme-typing-svg.herokuapp.com?font=Poppins&weight=700&size=34&pause=1500&color=2DD4BF&center=true&vCenter=true&width=640&lines=Muhammad+Amir+Khasru" alt="Muhammad Amir Khasru" />
+  <br />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=19&pause=1000&color=E2E8F0&center=true&vCenter=true&width=580&lines=Full-Stack+Web+Developer+(MERN);TypeScript+%26+React+Developer;PostgreSQL+%26+MongoDB+Engineer" alt="Role Typing SVG" />
+
 </div>
 
   <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=21&pause=1000&color=2DD4BF&center=true&vCenter=true&width=540&lines=Full-Stack+Web+Developer+(MERN);TypeScript+%26+React+Developer;Building+Clean+%26+Scalable+Web+Apps" alt="Typing SVG" />
