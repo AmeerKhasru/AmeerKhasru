@@ -1,6 +1,6 @@
 <div align="center">
 
- <div align="center">
+<div align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0F172A&customColorList=12&height=140&section=header&text=Muhammad%20Amir%20Khasru&fontSize=38&fontColor=2DD4BF&fontAlignY=38&desc=Full-Stack%20Web%20Developer%20%7C%20TypeScript%20%26%20PostgreSQL&descAlignY=62&descColor=E2E8F0" alt="Muhammad Amir Khasru" />
 </div>
 
