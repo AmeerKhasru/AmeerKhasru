@@ -1,10 +1,7 @@
 <div align="center">
 
-<div align="center">
-
   <img src="https://readme-typing-svg.herokuapp.com?font=Poppins&weight=700&size=34&pause=1500&color=2DD4BF&center=true&vCenter=true&width=640&lines=Muhammad+Amir+Khasru" alt="Muhammad Amir Khasru" />
-</div>
-
+  <br />
   <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=21&pause=1000&color=2DD4BF&center=true&vCenter=true&width=540&lines=Full-Stack+Web+Developer+(MERN);TypeScript+%26+React+Developer;Building+Clean+%26+Scalable+Web+Apps" alt="Typing SVG" />
 
   <br /><br />
@@ -75,9 +72,42 @@
 
 <div align="center">
 
-  <img src="https://streak-stats.demolab.com?user=AmeerKhasru&theme=tokyonight&hide_border=true&ring=2DD4BF&fire=F59E0B&currStreakLabel=2DD4BF" alt="GitHub Streak" />
+  <img src="https://streak-stats.demolab.com?user=AmeerKhasru&theme=tokyonight&hide_border=true&ring=2DD4BF&fire=F59E0B&currStreakLabel=2DD4BF&v=20261224" alt="GitHub Streak" />
 
   <br /><br />
 
   <img src="https://img.shields.io/github/followers/AmeerKhasru?label=Followers&style=for-the-badge&color=0F172A&labelColor=2DD4BF" alt="Followers" />
-  <img src="
+  <img src="https://img.shields.io/github/stars/AmeerKhasru?label=Stars&style=for-the-badge&color=0F172A&labelColor=F59E0B" alt="Stars" />
+
+  <br /><br />
+
+  <img src="https://komarev.com/ghpvc/?username=AmeerKhasru&color=2DD4BF&style=flat-square" alt="Profile Views" />
+
+</div>
+
+---
+
+<div align="center">
+
+  <h3>📫 Let's Build Something Together</h3>
+
+  <blockquote>
+    <p align="center">
+      <b>Open to full-stack web development opportunities, freelance projects, and collaborative builds.</b><br />
+      Let's connect and turn ideas into clean, reliable software.
+    </p>
+  </blockquote>
+
+  <a href="https://www.linkedin.com/in/muhammadamirkhasru/" target="_blank">
+    <img src="https://img.shields.io/badge/Let's_Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Let's Connect on LinkedIn" />
+  </a>
+  <a href="mailto:muhammadamirkhasru@gmail.com">
+    <img src="https://img.shields.io/badge/Hire_or_Collaborate_via_Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Hire or Collaborate via Email" />
+  </a>
+  <a href="https://khasruportfolio.netlify.app/" target="_blank">
+    <img src="https://img.shields.io/badge/View_My_Projects_&_Work-0F172A?style=for-the-badge&logo=google-chrome&logoColor=2DD4BF" alt="View My Projects & Work" />
+  </a>
+
+  <p>📧 <b>Email:</b> <a href="mailto:muhammadamirkhasru@gmail.com">muhammadamirkhasru@gmail.com</a></p>
+
+</div>
