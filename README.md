@@ -1,6 +1,8 @@
 <div align="center">
 
-  <h1>Amir Khasru</h1>
+ <div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0F172A&customColorList=12&height=140&section=header&text=Muhammad%20Amir%20Khasru&fontSize=38&fontColor=2DD4BF&fontAlignY=38&desc=Full-Stack%20Web%20Developer%20%7C%20TypeScript%20%26%20PostgreSQL&descAlignY=62&descColor=E2E8F0" alt="Muhammad Amir Khasru" />
+</div>
 
   <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=21&pause=1000&color=2DD4BF&center=true&vCenter=true&width=540&lines=Full-Stack+Web+Developer+(MERN);TypeScript+%26+React+Developer;Building+Clean+%26+Scalable+Web+Apps" alt="Typing SVG" />
 
