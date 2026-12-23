@@ -3,9 +3,6 @@
 <div align="center">
 
   <img src="https://readme-typing-svg.herokuapp.com?font=Poppins&weight=700&size=34&pause=1500&color=2DD4BF&center=true&vCenter=true&width=640&lines=Muhammad+Amir+Khasru" alt="Muhammad Amir Khasru" />
-  <br />
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=19&pause=1000&color=E2E8F0&center=true&vCenter=true&width=580&lines=Full-Stack+Web+Developer+(MERN);TypeScript+%26+React+Developer;PostgreSQL+%26+MongoDB+Engineer" alt="Role Typing SVG" />
-
 </div>
 
   <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=21&pause=1000&color=2DD4BF&center=true&vCenter=true&width=540&lines=Full-Stack+Web+Developer+(MERN);TypeScript+%26+React+Developer;Building+Clean+%26+Scalable+Web+Apps" alt="Typing SVG" />
